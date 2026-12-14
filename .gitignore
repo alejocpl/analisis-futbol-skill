@@ -1,0 +1,10 @@
+# Informes generados al probar la skill
+informes-futbol/
+*.log
+
+# Sistema operativo y editores
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

@@ -1,0 +1,11 @@
+---
+description: Analista profesional de fútbol basado en datos reales. Actívala cuando el usuario pida analizar uno o varios partidos de fútbol y generar un informe HTML interactivo.
+globs:
+alwaysApply: false
+---
+
+Cuando el usuario solicite analizar uno o varios partidos de fútbol dando los equipos, lee y sigue paso a paso:
+- `skills/analisis-futbol/SKILL.md`
+- `skills/analisis-futbol/references/html-template-guide.md`
+
+Asegúrate de investigar datos actualizados en la web sin inventar cifras, declarar cualquier métrica no disponible públicamente, generar un HTML autocontenido con orden **Escenarios → Forma/H2H/Táctica → Métricas/Entorno**, y entregar un resumen ejecutivo en el chat.
